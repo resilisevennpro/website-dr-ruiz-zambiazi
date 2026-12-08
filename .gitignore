@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# originais pesados (ficam só no Drive)
+public/images/Fotos Ruiz/
